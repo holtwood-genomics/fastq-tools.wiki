@@ -1,13 +1,36 @@
-**FastQTools**
+**FastQTools** `v3.1.0`
 
 - [[Home]]
 
-**技术文档**
+**🚀 快速上手**
 
-- [[FASTQ Format Notes]]
+- [[Getting Started]]
+- [[CLI Reference]]
+
+**🏗️ 架构与设计**
+
+- [[Architecture]]
+- [[API Reference]]
+
+**🔧 构建与部署**
+
+- [[Build and CI]]
+- [[DevContainer and Docker]]
+
+**🧪 质量工程**
+
+- [[Testing Strategy]]
+- [[Code Quality Tools]]
 - [[Performance Benchmarks]]
 
-**开发记录**
+**📖 规范与参考**
 
-- [[Build and CI Notes]]
-- [[Debug Notes]]
+- [[FASTQ Format Notes]]
+- [[Coding Standards]]
+- [[Contributing Guide]]
+
+**🔗 外部链接**
+
+- [在线文档](https://lessup.github.io/fastq-tools/)
+- [源代码](https://github.com/LessUp/fastq-tools)
+- [Issues](https://github.com/LessUp/fastq-tools/issues)
